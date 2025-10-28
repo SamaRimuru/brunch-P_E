@@ -1,0 +1,30 @@
+{
+  "name": "estufa-inteligente",
+  "version": "1.0.0",
+  "description": "API para telemetria com ESP32, MySQL e React Native",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "telemetria",
+    "esp32",
+    "mysql",
+    "express",
+    "react-native",
+    "estufa-inteligente"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
